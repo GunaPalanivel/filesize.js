@@ -1933,6 +1933,7 @@ describe("precision rounding", () => {
 
 	it("should round a half up when scaling lands just below it", () => {
 		assert.strictEqual(filesize(1005), "1.01 kB");
+		assert.strictEqual(filesize(2005), "2.01 kB");
 		assert.strictEqual(filesize(2135), "2.14 kB");
 		assert.strictEqual(filesize(-1005), "-1.01 kB");
 		assert.strictEqual(filesize(4031500, { round: 3 }), "4.032 MB");
